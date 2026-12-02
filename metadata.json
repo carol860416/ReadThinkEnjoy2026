@@ -1,0 +1,6 @@
+{
+  "name": "Moxa 讀思樂｜閱讀提案計畫成果展",
+  "description": "Moxa 讀思樂閱讀提案計畫線上成果展，集結跨部門讀書會的自拍影片與數位電子白板共創成果，提供篩選檢視與即時互動交流。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
